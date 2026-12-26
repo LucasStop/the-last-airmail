@@ -63,7 +63,7 @@ Marcos: "P" é o protótipo cinza; "V", as três primeiras ilhas completas, com 
 - Proposta: voz gravada, escrever cartas para outros jogadores, celular e console.
 
 ## Medidas de sucesso (proposta)
-- **Protótipo:** três pessoas chegam a uma ilha sem explicação e pelo menos duas dizem, com as próprias palavras, que a altura muda o rumo. Se não, a regra do vento muda antes da arte.
+- **Protótipo:** o agente testa no Mac e no Nitro, sozinho e com as duas máquinas na mesma sala, e tudo funciona. Quando o Lucas joga, o sinal bom é: ele percebe, sem explicação, que a altura muda o rumo. Se não, a regra do vento muda antes da arte. O teste com três pessoas foi adiado em 2026-12-26; o teste do Lucas não trava. A diversão que ninguém testou é um risco aceito.
 - **Lançamento:** três pessoas de fora terminam a história online, uma em cada sistema, sem ajuda, e pelo menos uma relê uma carta no álbum.
 
 ## Further Notes

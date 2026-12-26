@@ -6,7 +6,7 @@ Status: aprovada em 2026-12-26 (Lucas).
 
 ## 1. Formato da suíte
 - Formato: Pirâmide com protótipo jogável
-- Por quê: Regras puras concentram o cálculo e são baratas de testar; física e rede pedem teste de cena e de duas instâncias; diversão e sensação de controle só gente jogando valida.
+- Por quê: Regras puras concentram o cálculo e são baratas de testar; física e rede pedem teste de cena e de duas instâncias; diversão e sensação de controle só gente jogando valida. Desde 2026-12-26 isso não trava: o agente testa o funcionamento no Mac e no Nitro, e a diversão fica anotada como não testada até o Lucas ou outra pessoa jogar.
 
 ## 2. Testes por parte
 
@@ -37,7 +37,7 @@ Tipos possíveis: estático, unitário, componente, integração, API, contrato,
 - Entradas, em todo PR: cada ação da seção 5 do [GDD](GDD.md) responde no teclado e no controle; trocar uma tecla vale na hora e depois de reabrir; trocar de aparelho no meio da partida muda os ícones; desligar o controle solta todos os botões, e religar volta a funcionar.
 - Entradas, em aparelho real: no fim de cada marco, uma partida inteira só no teclado e outra só no controle, no Mac e no Windows, desligando e religando o controle no meio. Anotar o modelo do controle, o sistema e o resultado na issue do marco.
 - Capturas: `tests/visual/capturas.sh` abre o jogo em janela real e salva cada tela e cada momento principal em três tamanhos de janela, com o texto normal e o maior. Toda mudança visual refaz as capturas afetadas, confere uma a uma e anota o resultado no PR. O CI não roda, porque não tem placa de vídeo.
-- Exploratório: sessão de 30 a 60 minutos com gente jogando no fim de cada marco, com as perguntas da seção 13 do [GDD](GDD.md).
+- Exploratório: sessão de 30 a 60 minutos no Mac e no Nitro, feita pelo agente no fim de cada marco, com as perguntas da seção 13 do [GDD](GDD.md).
 - Não funcionais: desempenho (monitores da Godot em máquina real; meta de 60 quadros por segundo no Mac M4 Pro e no Nitro), segurança (gitleaks + versão fixa e leitura de todo addon), acessibilidade (checagem manual: contraste, remapear teclas, reduzir movimento), compatibilidade (macOS Apple Silicon, Windows 11 e Linux x86_64).
 
 ## 4. Regras
