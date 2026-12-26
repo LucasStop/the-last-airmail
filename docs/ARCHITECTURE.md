@@ -89,13 +89,15 @@ Pessoas no cesto têm posição relativa a ele, então o atraso não as faz esco
 
 | Critério | Tally, plano grátis | Google Forms |
 |---|---|---|
-| Quem responde precisa de conta | Não encontrei exigência; testar sem login antes do lançamento | Relatos de pedido de login; anexo exige conta Google |
+| Quem responde precisa de conta | Não; resposta enviada sem login em 2026-12-26 | Relatos de pedido de login; anexo exige conta Google |
 | Limite de respostas | Sem limite no [uso normal](https://tally.so/help/fair-use-policy) (referência: 50 mil por mês) | não conferido |
 | Jogo e versão pelo endereço | [Campo oculto, grátis](https://tally.so/help/hidden-fields) | não conferido |
 | Exportar e apagar | [Sim, à mão](https://tally.so/help/gdpr); apagar sozinho por prazo só no plano pago | não conferido |
 | Onde ficam os dados | Europa, criptografados | não conferido |
 
-A conta é criada pelo Lucas, na issue de suporte do Palco Abaixo. O endereço fica em um único lugar do código, para trocar de ferramenta sem mexer no resto.
+**Endereço:** `https://tally.so/r/OQ0x98?game=the-last-airmail&version=<versão>`. Os campos ocultos são `game` (sempre `the-last-airmail`) e `version` (a versão do jogo, por exemplo `0.1.0`).
+
+O formulário está na conta do Lucas. O endereço fica em um único lugar do código, para trocar de ferramenta sem mexer no resto.
 
 ## 5. Dados
 
