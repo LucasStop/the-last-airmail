@@ -390,3 +390,5 @@ depende: us-19, arte, textos
 Capa com o logo sobre arte do jogo, imagem do balão entre duas ilhas, texto da página, instruções para abrir, aviso de privacidade e declaração de uso de IA. Comparar antes com SkyMail Simulator.
 
 Aceite: página completa em rascunho, sem contar o final, aprovada pelo Lucas antes de publicar.
+
+Mídia e divulgação (GIFs, banner, trailer, miniatura, devlog e conferência) seguem `docs/PUBLISH.md` da pasta `draft-take` do estúdio, fora deste repositório.
